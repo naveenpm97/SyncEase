@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Suite">
+	<listeners>
+		<listener class-name="orderEase.scm.genericUtility.ListenersClassImplementation"></listener>
+	</listeners>
+  <test name="Test1">
+    <classes>
+      <class name="supplier.IT_UpdateProductQuantityAndValidateTest"/>
+      <class name="supplier.Smoke_ReportModuleNavigationTest"/>
+      <class name="supplier.IT_Customer_To_OrdersTest"/>
+      <class name="supplier.Smoke_CustomerModuleNavigationTest"/>
+      <class name="supplier.Smoke_LoginTest"/>
+      <class name="supplier.IT_CreateNewCustomerAndValidateTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+   <test name="Test2">
+    <classes>
+      <class name="supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest"/>
+      <class name="supplier.ST_Order_Shipment_InvoiceTest"/>
+      <class name="supplier.ST_Complete_Order_ProcessingTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[This is Before Suite]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser Launched Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged in Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Logged out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[This is after Suite]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-09T22:30:45 IST" name="Suite" finished-at="2025-12-09T22:35:59 IST" duration-ms="314682">
+    <groups>
+      <group name="regression">
+        <method signature="ST_AddCustomer_SelectProduct_PlaceOrderTest.toAddCustomerTest()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" name="toAddCustomerTest" class="supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest"/>
+        <method signature="ST_Complete_Order_ProcessingTest.Complete_Order_ProcessingTest()[pri:0, instance:supplier.ST_Complete_Order_ProcessingTest@7770f470]" name="Complete_Order_ProcessingTest" class="supplier.ST_Complete_Order_ProcessingTest"/>
+        <method signature="ST_Order_Shipment_InvoiceTest.toOrder_Shipment_InvoiceTest()[pri:0, instance:supplier.ST_Order_Shipment_InvoiceTest@544fa968]" name="toOrder_Shipment_InvoiceTest" class="supplier.ST_Order_Shipment_InvoiceTest"/>
+        <method signature="Smoke_CustomerModuleNavigationTest.toCustomerModuleNavigationTest()[pri:0, instance:supplier.Smoke_CustomerModuleNavigationTest@24313fcc]" name="toCustomerModuleNavigationTest" class="supplier.Smoke_CustomerModuleNavigationTest"/>
+        <method signature="Smoke_LoginTest.toCheckloginTest()[pri:0, instance:supplier.Smoke_LoginTest@7d20d0b]" name="toCheckloginTest" class="supplier.Smoke_LoginTest"/>
+        <method signature="Smoke_ReportModuleNavigationTest.toSmoke_ReportModuleNavigationTest()[pri:0, instance:supplier.Smoke_ReportModuleNavigationTest@d35dea7]" name="toSmoke_ReportModuleNavigationTest" class="supplier.Smoke_ReportModuleNavigationTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="IT_CreateNewCustomerAndValidateTest.toCreateNewCustomerAndValidateTest()[pri:0, instance:supplier.IT_CreateNewCustomerAndValidateTest@77f1baf5]" name="toCreateNewCustomerAndValidateTest" class="supplier.IT_CreateNewCustomerAndValidateTest"/>
+        <method signature="IT_Customer_To_OrdersTest.toCustomer_To_OrdersTest()[pri:0, instance:supplier.IT_Customer_To_OrdersTest@5e5d171f]" name="toCustomer_To_OrdersTest" class="supplier.IT_Customer_To_OrdersTest"/>
+        <method signature="IT_UpdateProductQuantityAndValidateTest.toUpdateProductQuantityTest()[pri:0, instance:supplier.IT_UpdateProductQuantityAndValidateTest@247bddad]" name="toUpdateProductQuantityTest" class="supplier.IT_UpdateProductQuantityAndValidateTest"/>
+        <method signature="Smoke_CustomerModuleNavigationTest.toCustomerModuleNavigationTest()[pri:0, instance:supplier.Smoke_CustomerModuleNavigationTest@24313fcc]" name="toCustomerModuleNavigationTest" class="supplier.Smoke_CustomerModuleNavigationTest"/>
+        <method signature="Smoke_LoginTest.toCheckloginTest()[pri:0, instance:supplier.Smoke_LoginTest@7d20d0b]" name="toCheckloginTest" class="supplier.Smoke_LoginTest"/>
+        <method signature="Smoke_ReportModuleNavigationTest.toSmoke_ReportModuleNavigationTest()[pri:0, instance:supplier.Smoke_ReportModuleNavigationTest@d35dea7]" name="toSmoke_ReportModuleNavigationTest" class="supplier.Smoke_ReportModuleNavigationTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-12-09T22:30:45 IST" name="Test" finished-at="2025-12-09T22:35:59 IST" duration-ms="314682">
+      <class name="supplier.Smoke_CustomerModuleNavigationTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.Smoke_CustomerModuleNavigationTest@24313fcc]" started-at="2025-12-09T22:35:00 IST" name="beforeClass" finished-at="2025-12-09T22:35:01 IST" duration-ms="915" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.Smoke_CustomerModuleNavigationTest@24313fcc]" started-at="2025-12-09T22:35:01 IST" name="beforeMethod" finished-at="2025-12-09T22:35:06 IST" duration-ms="4977" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toCustomerModuleNavigationTest()[pri:0, instance:supplier.Smoke_CustomerModuleNavigationTest@24313fcc]" started-at="2025-12-09T22:35:06 IST" name="toCustomerModuleNavigationTest" finished-at="2025-12-09T22:35:12 IST" duration-ms="6206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCustomerModuleNavigationTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.Smoke_CustomerModuleNavigationTest@24313fcc]" started-at="2025-12-09T22:35:12 IST" name="afterMethod" finished-at="2025-12-09T22:35:13 IST" duration-ms="104" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.Smoke_CustomerModuleNavigationTest@24313fcc]" started-at="2025-12-09T22:35:13 IST" name="afterClass" finished-at="2025-12-09T22:35:13 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.Smoke_CustomerModuleNavigationTest -->
+      <class name="supplier.IT_UpdateProductQuantityAndValidateTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.IT_UpdateProductQuantityAndValidateTest@247bddad]" started-at="2025-12-09T22:32:52 IST" name="beforeClass" finished-at="2025-12-09T22:32:53 IST" duration-ms="879" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.IT_UpdateProductQuantityAndValidateTest@247bddad]" started-at="2025-12-09T22:32:53 IST" name="beforeMethod" finished-at="2025-12-09T22:32:58 IST" duration-ms="4438" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toUpdateProductQuantityTest()[pri:0, instance:supplier.IT_UpdateProductQuantityAndValidateTest@247bddad]" started-at="2025-12-09T22:32:58 IST" name="toUpdateProductQuantityTest" finished-at="2025-12-09T22:33:10 IST" duration-ms="12762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toUpdateProductQuantityTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.IT_UpdateProductQuantityAndValidateTest@247bddad]" started-at="2025-12-09T22:33:10 IST" name="afterMethod" finished-at="2025-12-09T22:33:10 IST" duration-ms="78" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.IT_UpdateProductQuantityAndValidateTest@247bddad]" started-at="2025-12-09T22:33:10 IST" name="afterClass" finished-at="2025-12-09T22:33:11 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.IT_UpdateProductQuantityAndValidateTest -->
+      <class name="supplier.ST_Order_Shipment_InvoiceTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.ST_Order_Shipment_InvoiceTest@544fa968]" started-at="2025-12-09T22:31:54 IST" name="beforeClass" finished-at="2025-12-09T22:31:54 IST" duration-ms="942" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.ST_Order_Shipment_InvoiceTest@544fa968]" started-at="2025-12-09T22:31:54 IST" name="beforeMethod" finished-at="2025-12-09T22:31:59 IST" duration-ms="4761" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toOrder_Shipment_InvoiceTest()[pri:0, instance:supplier.ST_Order_Shipment_InvoiceTest@544fa968]" started-at="2025-12-09T22:31:59 IST" name="toOrder_Shipment_InvoiceTest" finished-at="2025-12-09T22:32:52 IST" duration-ms="52641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toOrder_Shipment_InvoiceTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.ST_Order_Shipment_InvoiceTest@544fa968]" started-at="2025-12-09T22:32:52 IST" name="afterMethod" finished-at="2025-12-09T22:32:52 IST" duration-ms="71" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.ST_Order_Shipment_InvoiceTest@544fa968]" started-at="2025-12-09T22:32:52 IST" name="afterClass" finished-at="2025-12-09T22:32:52 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.ST_Order_Shipment_InvoiceTest -->
+      <class name="supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" started-at="2025-12-09T22:30:45 IST" name="beforeSuite" finished-at="2025-12-09T22:30:45 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is Before Suite]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" started-at="2025-12-09T22:30:45 IST" name="beforeClass" finished-at="2025-12-09T22:30:47 IST" duration-ms="1868" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" started-at="2025-12-09T22:30:47 IST" name="beforeMethod" finished-at="2025-12-09T22:30:52 IST" duration-ms="5308" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toAddCustomerTest()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" started-at="2025-12-09T22:30:52 IST" name="toAddCustomerTest" finished-at="2025-12-09T22:31:53 IST" duration-ms="61080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toAddCustomerTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" started-at="2025-12-09T22:31:53 IST" name="afterMethod" finished-at="2025-12-09T22:31:53 IST" duration-ms="101" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" started-at="2025-12-09T22:31:53 IST" name="afterClass" finished-at="2025-12-09T22:31:54 IST" duration-ms="355" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest@8297b3a]" started-at="2025-12-09T22:35:59 IST" name="afterSuite" finished-at="2025-12-09T22:35:59 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is after Suite]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- supplier.ST_AddCustomer_SelectProduct_PlaceOrderTest -->
+      <class name="supplier.Smoke_LoginTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.Smoke_LoginTest@7d20d0b]" started-at="2025-12-09T22:35:13 IST" name="beforeClass" finished-at="2025-12-09T22:35:14 IST" duration-ms="875" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.Smoke_LoginTest@7d20d0b]" started-at="2025-12-09T22:35:14 IST" name="beforeMethod" finished-at="2025-12-09T22:35:18 IST" duration-ms="4308" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toCheckloginTest()[pri:0, instance:supplier.Smoke_LoginTest@7d20d0b]" started-at="2025-12-09T22:35:18 IST" name="toCheckloginTest" finished-at="2025-12-09T22:35:22 IST" duration-ms="3558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCheckloginTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.Smoke_LoginTest@7d20d0b]" started-at="2025-12-09T22:35:22 IST" name="afterMethod" finished-at="2025-12-09T22:35:22 IST" duration-ms="61" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.Smoke_LoginTest@7d20d0b]" started-at="2025-12-09T22:35:22 IST" name="afterClass" finished-at="2025-12-09T22:35:22 IST" duration-ms="213" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.Smoke_LoginTest -->
+      <class name="supplier.IT_Customer_To_OrdersTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.IT_Customer_To_OrdersTest@5e5d171f]" started-at="2025-12-09T22:34:13 IST" name="beforeClass" finished-at="2025-12-09T22:34:14 IST" duration-ms="896" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.IT_Customer_To_OrdersTest@5e5d171f]" started-at="2025-12-09T22:34:14 IST" name="beforeMethod" finished-at="2025-12-09T22:34:19 IST" duration-ms="4700" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toCustomer_To_OrdersTest()[pri:0, instance:supplier.IT_Customer_To_OrdersTest@5e5d171f]" started-at="2025-12-09T22:34:19 IST" name="toCustomer_To_OrdersTest" finished-at="2025-12-09T22:35:00 IST" duration-ms="41212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCustomer_To_OrdersTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.IT_Customer_To_OrdersTest@5e5d171f]" started-at="2025-12-09T22:35:00 IST" name="afterMethod" finished-at="2025-12-09T22:35:00 IST" duration-ms="60" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.IT_Customer_To_OrdersTest@5e5d171f]" started-at="2025-12-09T22:35:00 IST" name="afterClass" finished-at="2025-12-09T22:35:00 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.IT_Customer_To_OrdersTest -->
+      <class name="supplier.ST_Complete_Order_ProcessingTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.ST_Complete_Order_ProcessingTest@7770f470]" started-at="2025-12-09T22:33:21 IST" name="beforeClass" finished-at="2025-12-09T22:33:22 IST" duration-ms="875" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.ST_Complete_Order_ProcessingTest@7770f470]" started-at="2025-12-09T22:33:22 IST" name="beforeMethod" finished-at="2025-12-09T22:33:26 IST" duration-ms="3968" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Complete_Order_ProcessingTest()[pri:0, instance:supplier.ST_Complete_Order_ProcessingTest@7770f470]" started-at="2025-12-09T22:33:26 IST" name="Complete_Order_ProcessingTest" finished-at="2025-12-09T22:34:13 IST" duration-ms="46894" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of [[ChromeDriver: chrome on windows (1a68778d526b59c9314d5c1f87e98cf8)] -> xpath: //ion-label[.='Orders']] (tried for 25 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\mohan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50870}, goog:processID: 13576, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50870/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1a68778d526b59c9314d5c1f87e98cf8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of [[ChromeDriver: chrome on windows (1a68778d526b59c9314d5c1f87e98cf8)] -> xpath: //ion-label[.='Orders']] (tried for 25 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\mohan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50870}, goog:processID: 13576, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50870/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1a68778d526b59c9314d5c1f87e98cf8
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at orderEase.scm.genericUtility.WebDriverUtility.toExplicitlyWaitTillElementIsVisible(WebDriverUtility.java:39)
+at supplier.ST_Complete_Order_ProcessingTest.Complete_Order_ProcessingTest(ST_Complete_Order_ProcessingTest.java:54)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Complete_Order_ProcessingTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.ST_Complete_Order_ProcessingTest@7770f470]" started-at="2025-12-09T22:34:13 IST" name="afterMethod" finished-at="2025-12-09T22:34:13 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.ST_Complete_Order_ProcessingTest@7770f470]" started-at="2025-12-09T22:34:13 IST" name="afterClass" finished-at="2025-12-09T22:34:13 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.ST_Complete_Order_ProcessingTest -->
+      <class name="supplier.Smoke_ReportModuleNavigationTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.Smoke_ReportModuleNavigationTest@d35dea7]" started-at="2025-12-09T22:33:11 IST" name="beforeClass" finished-at="2025-12-09T22:33:12 IST" duration-ms="892" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.Smoke_ReportModuleNavigationTest@d35dea7]" started-at="2025-12-09T22:33:12 IST" name="beforeMethod" finished-at="2025-12-09T22:33:16 IST" duration-ms="4321" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toSmoke_ReportModuleNavigationTest()[pri:0, instance:supplier.Smoke_ReportModuleNavigationTest@d35dea7]" started-at="2025-12-09T22:33:16 IST" name="toSmoke_ReportModuleNavigationTest" finished-at="2025-12-09T22:33:21 IST" duration-ms="4836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toSmoke_ReportModuleNavigationTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.Smoke_ReportModuleNavigationTest@d35dea7]" started-at="2025-12-09T22:33:21 IST" name="afterMethod" finished-at="2025-12-09T22:33:21 IST" duration-ms="64" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.Smoke_ReportModuleNavigationTest@d35dea7]" started-at="2025-12-09T22:33:21 IST" name="afterClass" finished-at="2025-12-09T22:33:21 IST" duration-ms="204" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.Smoke_ReportModuleNavigationTest -->
+      <class name="supplier.IT_CreateNewCustomerAndValidateTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:supplier.IT_CreateNewCustomerAndValidateTest@77f1baf5]" started-at="2025-12-09T22:35:22 IST" name="beforeClass" finished-at="2025-12-09T22:35:23 IST" duration-ms="877" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Launched Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:supplier.IT_CreateNewCustomerAndValidateTest@77f1baf5]" started-at="2025-12-09T22:35:23 IST" name="beforeMethod" finished-at="2025-12-09T22:35:27 IST" duration-ms="4086" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged in Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toCreateNewCustomerAndValidateTest()[pri:0, instance:supplier.IT_CreateNewCustomerAndValidateTest@77f1baf5]" started-at="2025-12-09T22:35:27 IST" name="toCreateNewCustomerAndValidateTest" finished-at="2025-12-09T22:35:59 IST" duration-ms="32285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCreateNewCustomerAndValidateTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:supplier.IT_CreateNewCustomerAndValidateTest@77f1baf5]" started-at="2025-12-09T22:35:59 IST" name="afterMethod" finished-at="2025-12-09T22:35:59 IST" duration-ms="74" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:supplier.IT_CreateNewCustomerAndValidateTest@77f1baf5]" started-at="2025-12-09T22:35:59 IST" name="afterClass" finished-at="2025-12-09T22:35:59 IST" duration-ms="292" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- supplier.IT_CreateNewCustomerAndValidateTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
